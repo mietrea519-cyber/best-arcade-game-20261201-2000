@@ -1,0 +1,38 @@
+/* EMBERLIGHT page chrome: the canvas fills a 1280x720 frame on a dark page. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05060f;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+#frame {
+  width: min(100vw, 177.78vh);
+  padding: 0;
+}
+
+#stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b1026;
+  cursor: crosshair;
+  outline: none;
+}
+
+#hint {
+  margin: 8px 0 0;
+  text-align: center;
+  color: #9aa3d1;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
